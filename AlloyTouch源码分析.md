@@ -1,4 +1,4 @@
-> 下面是为了兼容各个浏览器的requestAnimationFrame和cancelAnimationFrame，AlloyTouch后面对目标属性的运动都是通过requestAnimationFrame进行的。这里不进行详细说明，主要是利用setTimeout来兼容不支持requestAnimationFrame的浏览器。
+## 开始分析源码
 
 ```js
 ;(function () {
@@ -28,7 +28,7 @@
 }());
 ```
 
-> 绑定时间封装成bind
+> 上面是为了兼容各个浏览器的requestAnimationFrame和cancelAnimationFrame，AlloyTouch后面对目标属性的运动都是通过requestAnimationFrame进行的。这里不进行详细说明，主要是利用setTimeout来兼容不支持requestAnimationFrame的浏览器。
 
 ```js
 (function () {
@@ -38,7 +38,7 @@
     }
 ```
 
-> 运动使用的缓动函数
+> 绑定时间封装成bind
 
 ```js
     function ease(x) {
@@ -46,7 +46,8 @@
     }
 ```
 
-> 逆向缓动，根据y的值求x。和上面的缓动函数相反。
+> 运动使用的缓动函数，根据x求y。即如下图所示，一个先加速再减速的过程，用来模拟摩擦力非常合适，当然回弹也是用的这段缓动。
+![](http://kmdjs.github.io/dnt/demo43/equation.png)
 
 ```js
     function reverseEase(y) {
@@ -54,7 +55,8 @@
     }
 ```
 
-![](http://kmdjs.github.io/dnt/demo43/equation.png)
+> 逆向缓动，根据y的值求x。和上面的缓动函数相反。注意这里求解出来y有两个值。即1 - Math.sqrt(1 - y * y)和1 + Math.sqrt(1 - y * y)。
+1 + Math.sqrt(1 - y * y)大于1，所以不采用。使用1 - Math.sqrt(1 - y * y)
 
 ```js
     function preventDefaultTest(el, exceptions) {
@@ -65,7 +67,11 @@
         }
         return false;
     }
+```
 
+> 用来检测INPUT|TEXTAREA|BUTTON|SELECT标签的，如果是这些标签将不会去阻止默认事件。负责会导致这些控件不可点
+
+```js
     var AlloyTouch = function (option) {
         
         this.element = typeof option.touch === "string" ? document.querySelector(option.touch) : option.touch;
