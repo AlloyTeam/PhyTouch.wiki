@@ -74,23 +74,32 @@
 
 ```js
     var AlloyTouch = function (option) {
-        
+        //this.element是用户触摸的对象
         this.element = typeof option.touch === "string" ? document.querySelector(option.touch) : option.touch;
+        //this.target是反馈触摸进行运动的对象
         this.target = this._getValue(option.target, this.element);
+        //监听用户垂直方向上的触摸还是水平方向上的触摸，默认值是监听垂直方向上的
         this.vertical = this._getValue(option.vertical, true);
+        //进行运动的属性
         this.property = option.property;
         this.tickID = 0;
-
+        //this.target的初始值
         this.initialVaule = this._getValue(option.initialVaule, this.target[this.property]);
         this.target[this.property] = this.initialVaule;
         this.fixed = this._getValue(option.fixed, false);
+        //灵敏度，类似鼠标灵敏度的概念。就是你移动10CM，光标也移动10CM?或者20CM?都可以通过灵敏度配出来~~
         this.sensitivity = this._getValue(option.sensitivity, 1);
+        //touch move时候的摩擦系数
         this.moveFactor = this._getValue(option.moveFactor, 1);
         this.factor = this._getValue(option.factor, 1);
         this.outFactor = this._getValue(option.outFactor, 0.3);
+        //最小值，超出会回弹
         this.min = option.min;
+        //最大值，超出会回弹
         this.max = option.max;
+        //加速度系数
         this.deceleration = 0.0006;
+        //惯性运动超出边界的最大值，默认是60
         this.maxRegion = this._getValue(option.maxRegion, 60);
 
         var noop = function () { };
@@ -109,6 +118,7 @@
         this.preventDefaultException = { tagName: /^(INPUT|TEXTAREA|BUTTON|SELECT)$/ };
         this.hasMin = !(this.min === undefined);
         this.hasMax = !(this.max === undefined);
+        //最大值不能小于最小值
         if (this.hasMin && this.hasMax && this.min > this.max) {
             throw "the min value can't be greater than the max value."
         }
