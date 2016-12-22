@@ -160,4 +160,5 @@ animationEnd就是运动结束之后的回调函数，会去执行用户从Alloy
 ## 开启AlloyTouch.FullPage之旅
 
 Github：[https://github.com/AlloyTeam/AlloyTouch](https://github.com/AlloyTeam/AlloyTouch)
+
 任何意见和建议欢迎[new issue](https://github.com/AlloyTeam/AlloyTouch/issues)，我们会第一时间反馈。
