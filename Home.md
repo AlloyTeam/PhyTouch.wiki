@@ -10,3 +10,5 @@ Welcome to the AlloyTouch wiki!
 * [AlloyTouch与three.js 3D模型交互](https://github.com/AlloyTeam/AlloyTouch/wiki/AlloyTouch%E4%B8%8Ethree.js-3D%E6%A8%A1%E5%9E%8B%E4%BA%A4%E4%BA%92)
 * [swing with transformjs](https://github.com/AlloyTeam/AlloyTouch/wiki/swing-with-transformjs)
 * [和transformjs一起摇摆](https://github.com/AlloyTeam/AlloyTouch/wiki/%E5%92%8Ctransformjs%E4%B8%80%E8%B5%B7%E6%91%87%E6%91%86)
+* [移动Web利器transformjs入门](https://github.com/AlloyTeam/AlloyTouch/wiki/%E7%A7%BB%E5%8A%A8Web%E5%88%A9%E5%99%A8transformjs%E5%85%A5%E9%97%A8)
+* [移动Web触摸与运动解决方案AlloyTouch开源啦](https://github.com/AlloyTeam/AlloyTouch/wiki/%E7%A7%BB%E5%8A%A8Web%E8%A7%A6%E6%91%B8%E4%B8%8E%E8%BF%90%E5%8A%A8%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88AlloyTouch%E5%BC%80%E6%BA%90%E5%95%A6)
