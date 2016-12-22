@@ -4,3 +4,4 @@ Welcome to the AlloyTouch wiki!
 * [Getting started with transformjs](https://github.com/AlloyTeam/AlloyTouch/wiki/Getting-started-with-transformjs)
 * [AlloyTouch写个轮播图](https://github.com/AlloyTeam/AlloyTouch/wiki/%E4%B8%80%E5%88%86%E9%92%9F%E6%90%9E%E5%AE%9AAlloyTouch%E5%9B%BE%E7%89%87%E8%BD%AE%E6%92%AD%E7%BB%84%E4%BB%B6)
 * [Using AlloyTouch to control three.js 3D model](https://github.com/AlloyTeam/AlloyTouch/wiki/Using-AlloyTouch-to-control--three.js-3D-model)
+* [transformjs玩转星球](https://github.com/AlloyTeam/AlloyTouch/wiki/transformjs%E7%8E%A9%E8%BD%AC%E6%98%9F%E7%90%83)
