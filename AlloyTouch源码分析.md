@@ -155,6 +155,8 @@
             this.x1 = this.preX = evt.touches[0].pageX;
             this.y1 = this.preY = evt.touches[0].pageY;
             this.start = this.vertical ? this.preY : this.preX;
+            this._firstTouchMove = true;
+            this._preventMove = false;
         },
         _move: function (evt) {
             if (this.isTouchStart) {
@@ -162,31 +164,41 @@
                     currentX = evt.touches[0].pageX,
                     currentY = evt.touches[0].pageY;
 
-                var d = (this.vertical ? currentY - this.preY : currentX - this.preX) * this.sensitivity;
-                var f = this.moveFactor;
-                if (this.hasMax && this.target[this.property] > this.max && d > 0) {
-                    f = this.outFactor;
-                } else if (this.hasMin && this.target[this.property] < this.min && d < 0) {
-                    f = this.outFactor;
+                if (this._firstTouchMove) {
+                    var dDis = Math.abs(currentX - this.x1) - Math.abs(currentY - this.y1);
+                    if (dDis > 0 && this.vertical) {
+                        this._preventMove = true;
+                    } else if (dDis < 0 && !this.vertical) {
+                        this._preventMove = true;
+                    }
+                    this._firstTouchMove = false;
                 }
-                d *= f;
-                this.preX = currentX;
-                this.preY = currentY;
-                if (!this.fixed) {
-                    this.target[this.property] += d;
+                if(!this._preventMove) {
+                    var d = (this.vertical ? currentY - this.preY : currentX - this.preX) * this.sensitivity;
+                    var f = this.moveFactor;
+                    if (this.hasMax && this.target[this.property] > this.max && d > 0) {
+                        f = this.outFactor;
+                    } else if (this.hasMin && this.target[this.property] < this.min && d < 0) {
+                        f = this.outFactor;
+                    }
+                    d *= f;
+                    this.preX = currentX;
+                    this.preY = currentY;
+                    if (!this.fixed) {
+                        this.target[this.property] += d;
+                    }
+                    this.change.call(this, this.target[this.property]);
+                    var timestamp = new Date().getTime();
+                    if (timestamp - this.startTime > 300) {
+                        this.startTime = timestamp;
+                        this.start = this.vertical ? this.preY : this.preX;
+                    }
+                    this.touchMove.call(this, evt, this.target[this.property]);
                 }
-                this.change.call(this, this.target[this.property]);
-                var timestamp = new Date().getTime();
-                if (timestamp - this.startTime > 300) {
-                    this.startTime = timestamp;
-                    this.start = this.vertical ? this.preY : this.preX;
-                }
-                this.touchMove.call(this, evt, this.target[this.property]);
 
                 if (this.preventDefault && !preventDefaultTest(evt.target, this.preventDefaultException)) {
-                        evt.preventDefault();
+                    evt.preventDefault();
                 }
-
 
                 if (len === 1) {
                     if (this.x2 !== null) {
@@ -221,9 +233,9 @@
             }
 
             this.x1 = this.x2 = this.y1 = this.y2 = null;
+
         },
         to: function (v, time, user_ease) {
-
             this._to(v, this._getValue(time, 600), user_ease || ease, this.change, function (value) {
                 this._calculateIndex();
                 this.reboundEnd.call(this, value);
@@ -256,7 +268,6 @@
                         this.animationEnd.call(this, value);
                     }.bind(this));
                 } else if (this.inertia) {
-                    //var y = evt.changedTouches[0].pageY;
                     var dt = new Date().getTime() - this.startTime;
                     if (dt < 300) {
                         var distance = ((this.vertical ? evt.changedTouches[0].pageY : evt.changedTouches[0].pageX) - this.start) * this.sensitivity,
@@ -306,6 +317,7 @@
 
             }
             this.x1 = this.x2 = this.y1 = this.y2 = null;
+
         },
         _to: function (value, time, ease, onChange, onEnd) {
             if (this.fixed) return;
