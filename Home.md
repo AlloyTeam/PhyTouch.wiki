@@ -3,7 +3,7 @@ Welcome to the AlloyTouch wiki!
 * [react动画难写？试试react版transformjs](https://github.com/AlloyTeam/AlloyTouch/wiki/react%E5%8A%A8%E7%94%BB%E9%9A%BE%E5%86%99%EF%BC%9F%E8%AF%95%E8%AF%95react%E7%89%88transformjs)
 * [AlloyTouch源码分析-未完待续](https://github.com/AlloyTeam/AlloyTouch/wiki/AlloyTouch%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90)
 * [Getting started with transformjs](https://github.com/AlloyTeam/AlloyTouch/wiki/Getting-started-with-transformjs)
-* [AlloyTouch写个轮播图](https://github.com/AlloyTeam/AlloyTouch/wiki/%E4%B8%80%E5%88%86%E9%92%9F%E6%90%9E%E5%AE%9AAlloyTouch%E5%9B%BE%E7%89%87%E8%BD%AE%E6%92%AD%E7%BB%84%E4%BB%B6)
+* [一分钟搞定AlloyTouch图片轮播组件](https://github.com/AlloyTeam/AlloyTouch/wiki/%E4%B8%80%E5%88%86%E9%92%9F%E6%90%9E%E5%AE%9AAlloyTouch%E5%9B%BE%E7%89%87%E8%BD%AE%E6%92%AD%E7%BB%84%E4%BB%B6)
 * [Using AlloyTouch to control three.js 3D model](https://github.com/AlloyTeam/AlloyTouch/wiki/Using-AlloyTouch-to-control--three.js-3D-model)
 * [transformjs玩转星球](https://github.com/AlloyTeam/AlloyTouch/wiki/transformjs%E7%8E%A9%E8%BD%AC%E6%98%9F%E7%90%83)
 * [AlloyTouch Button插件 不再愁click延迟和点击态](https://github.com/AlloyTeam/AlloyTouch/wiki/AlloyTouch-Button%E6%8F%92%E4%BB%B6-%E4%B8%8D%E5%86%8D%E6%84%81click%E5%BB%B6%E8%BF%9F%E5%92%8C%E7%82%B9%E5%87%BB%E6%80%81)
