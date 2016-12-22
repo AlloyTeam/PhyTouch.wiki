@@ -8,3 +8,5 @@ Welcome to the AlloyTouch wiki!
 * [transformjs玩转星球](https://github.com/AlloyTeam/AlloyTouch/wiki/transformjs%E7%8E%A9%E8%BD%AC%E6%98%9F%E7%90%83)
 * [AlloyTouch Button插件 不再愁click延迟和点击态](https://github.com/AlloyTeam/AlloyTouch/wiki/AlloyTouch-Button%E6%8F%92%E4%BB%B6-%E4%B8%8D%E5%86%8D%E6%84%81click%E5%BB%B6%E8%BF%9F%E5%92%8C%E7%82%B9%E5%87%BB%E6%80%81)
 * [AlloyTouch与three.js 3D模型交互](https://github.com/AlloyTeam/AlloyTouch/wiki/AlloyTouch%E4%B8%8Ethree.js-3D%E6%A8%A1%E5%9E%8B%E4%BA%A4%E4%BA%92)
+* [swing with transformjs](https://github.com/AlloyTeam/AlloyTouch/wiki/swing-with-transformjs)
+* [和transformjs一起摇摆](https://github.com/AlloyTeam/AlloyTouch/wiki/%E5%92%8Ctransformjs%E4%B8%80%E8%B5%B7%E6%91%87%E6%91%86)
