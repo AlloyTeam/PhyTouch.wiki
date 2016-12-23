@@ -2,7 +2,7 @@
 
 ![](http://images2015.cnblogs.com/blog/105416/201612/105416-20161222110211620-1131519869.png)
 
-
+演示地址也可以点击[这里](http://alloyteam.github.io/AlloyTouch/full_page/)。
 插件代码可以在[这里](https://github.com/AlloyTeam/AlloyTouch/blob/master/alloy_touch.full_page.js)找到。
 
 > 注意，虽然是扫码体验，但是AlloyTouch.FullPage特意对鼠标滚轮事件进行了兼容，所以PC上的全屏滚动页面也可以使用它来快速制作。
