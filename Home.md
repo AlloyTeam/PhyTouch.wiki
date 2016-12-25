@@ -1,9 +1,9 @@
 Welcome to the AlloyTouch wiki!
+* [AlloyTouch源码分析-未完待续](https://github.com/AlloyTeam/AlloyTouch/wiki/AlloyTouch%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90)
 * [AlloyTouch FullPage Plugin-中文](https://github.com/AlloyTeam/AlloyTouch/wiki/AlloyTouch-FullPage-Plugin)
 * [AlloyTouch FullPage Plugin-English](https://github.com/AlloyTeam/AlloyTouch/wiki/FullPage-Plugin)
 * [react动画难写？试试react版transformjs](https://github.com/AlloyTeam/AlloyTouch/wiki/react%E5%8A%A8%E7%94%BB%E9%9A%BE%E5%86%99%EF%BC%9F%E8%AF%95%E8%AF%95react%E7%89%88transformjs)
 * [React animation difficult to write? Try transformjs of react version](https://github.com/AlloyTeam/AlloyTouch/wiki/React-animation-difficult-to-write%3F-Try-transformjs-of-react-version)
-* [AlloyTouch源码分析-未完待续](https://github.com/AlloyTeam/AlloyTouch/wiki/AlloyTouch%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90)
 * [Getting started with transformjs](https://github.com/AlloyTeam/AlloyTouch/wiki/Getting-started-with-transformjs)
 * [移动Web利器transformjs入门](https://github.com/AlloyTeam/AlloyTouch/wiki/%E7%A7%BB%E5%8A%A8Web%E5%88%A9%E5%99%A8transformjs%E5%85%A5%E9%97%A8)
 * [一分钟搞定AlloyTouch图片轮播组件](https://github.com/AlloyTeam/AlloyTouch/wiki/%E4%B8%80%E5%88%86%E9%92%9F%E6%90%9E%E5%AE%9AAlloyTouch%E5%9B%BE%E7%89%87%E8%BD%AE%E6%92%AD%E7%BB%84%E4%BB%B6)
