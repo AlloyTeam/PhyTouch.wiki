@@ -57,7 +57,8 @@
 ```
 
 > 逆向缓动，根据y的值求x。和上面的缓动函数相反。注意这里求解出来y有两个值。即1 - Math.sqrt(1 - y * y)和1 + Math.sqrt(1 - y * y)。
-1 + Math.sqrt(1 - y * y)大于1，所以不采用。使用1 - Math.sqrt(1 - y * y)
+1 + Math.sqrt(1 - y * y)大于1，所以不采用。使用1 - Math.sqrt(1 - y * y)。
+> 这个函数主要用于当运动超出min和max边界不能完整完成一次运动过程的时候求出其中不完整的路程的消耗的时间。
 
 ```js
     function preventDefaultTest(el, exceptions) {
