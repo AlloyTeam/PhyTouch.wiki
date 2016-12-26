@@ -1,3 +1,5 @@
+原文链接：[Scoped-CSS规范草案](https://github.com/AlloyTeam/AlloyTouch/wiki/Scoped-CSS规范草案)
+
 ## 写在前面
 
 问:什么是Scoped CSS规范？
@@ -10,7 +12,10 @@
 
 方案一：
 如果用webpack的话，可以参考css-loader的这个功能：
-![{B30C4432-4F59-4457-AEA3-B50FBC0352F6}.png](.\{B30C4432-4F59-4457-AEA3-B50FBC0352F6}.png)
+
+![](http://images2015.cnblogs.com/blog/105416/201612/105416-20161226160741601-1648420713.png)
+
+
 一段hash + 组件名，这个可能兼顾了辨识度 + 命名污染的问题。
 
 方案二：
