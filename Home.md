@@ -1,5 +1,6 @@
 Welcome to the AlloyTouch wiki!
 * [AlloyTouch源码分析-未完待续](https://github.com/AlloyTeam/AlloyTouch/wiki/AlloyTouch%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90)
+* [transformjs污染了DOM?是你不了解它的强大](https://github.com/AlloyTeam/AlloyTouch/wiki/Powerful-transformjs)
 * [AlloyTouch FullPage Plugin-中文](https://github.com/AlloyTeam/AlloyTouch/wiki/AlloyTouch-FullPage-Plugin)
 * [AlloyTouch FullPage Plugin-English](https://github.com/AlloyTeam/AlloyTouch/wiki/FullPage-Plugin)
 * [react动画难写？试试react版transformjs](https://github.com/AlloyTeam/AlloyTouch/wiki/react%E5%8A%A8%E7%94%BB%E9%9A%BE%E5%86%99%EF%BC%9F%E8%AF%95%E8%AF%95react%E7%89%88transformjs)
