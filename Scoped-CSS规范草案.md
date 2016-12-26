@@ -1,4 +1,4 @@
-原文链接：[Scoped-CSS规范草案](https://github.com/AlloyTeam/AlloyTouch/wiki/Scoped-CSS规范草案)
+原文链接：[https://github.com/AlloyTeam/AlloyTouch/wiki/Scoped-CSS规范草案](https://github.com/AlloyTeam/AlloyTouch/wiki/Scoped-CSS规范草案)
 
 ## 写在前面
 
