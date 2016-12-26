@@ -1,4 +1,4 @@
-原文链接: [http://alloyteam.github.io/AlloyTouch/transformjs/](http://alloyteam.github.io/AlloyTouch/transformjs/)
+原文链接: [https://github.com/AlloyTeam/AlloyTouch/wiki/Powerful-transformjs](https://github.com/AlloyTeam/AlloyTouch/wiki/Powerful-transformjs)
 
 ## 写在前面
 上星期在React微信群里，有小伙伴觉得transformjs直接给DOM添加属性太激进，不可取（由于不在那个微信群，不明白为什么React会谈到transformjs？！）。关于这点，其实在一年半前腾讯内部就有相关声音，腾讯内部的小伙伴建议，不要污染那么多吧~~，给个总的namespace，如：
