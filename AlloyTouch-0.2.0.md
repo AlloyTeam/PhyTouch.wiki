@@ -97,7 +97,7 @@ if (this.step) {
 
 * 问：AlloyTouch和transformjs什么关系？
 * 答：没有关系。AlloyTouch专注于触摸和运动，transformjs提供DOM和任意对象transformation能力以及一些基础工具函数。
-* 但是建议一起使用。这里需要注意的是，CSS版本的AlloyTouch强制必须和transformjs一起使用。
+但是建议一起使用。这里需要注意的是，CSS版本的AlloyTouch强制必须和transformjs一起使用。
 
 ## 开始AlloyTouch
 
