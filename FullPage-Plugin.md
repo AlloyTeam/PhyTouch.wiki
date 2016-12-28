@@ -2,7 +2,7 @@
 
 ![](http://images2015.cnblogs.com/blog/105416/201612/105416-20161222110211620-1131519869.png)
 
-You can also click here to visit the [here](http://alloyteam.github.io/AlloyTouch/full_page/). Plugin code can be found [here](https://github.com/AlloyTeam/AlloyTouch/blob/master/alloy_touch.full_page.js).
+You can also [click here](http://alloyteam.github.io/AlloyTouch/full_page/) to visit the demo. Plugin code can be found [here](https://github.com/AlloyTeam/AlloyTouch/blob/master/alloy_touch.full_page.js).
 
 > AlloyTouch.FullPage is compatible with mouse wheel events, so the full screen scrolling page on PC can also be used to make it quickly.
 
