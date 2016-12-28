@@ -4,7 +4,7 @@
 
 支持动态切换 raf 和 transition~~
 
-AlloyTouch在这个基础上更加激进，直接支持change事件，不用用户去关系RAF还是transition，也不用用户去手动切换。那么是怎么做到了？往下看。
+AlloyTouch在这个基础上更加激进，直接支持change事件，不用用户去关心RAF还是transition，也不用用户去手动切换。那么是怎么做到了？往下看。
 
 ## 主要更新
 
