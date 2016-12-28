@@ -87,16 +87,20 @@ if (this.step) {
 ## Q&A
 
 问：那么非CSS版本还有存在的意义吗？
+
 答：有的，因为非CSS不仅仅可以用于DOM,还能用于WebGL、Canvas，并且运动属性无关。CSS版本没有这些功能。
 
 问：AlloyTouch如何做到这么小的尺寸？
+
 答：AlloyTouch专注于数字的加速减速和回弹，抽象级别较高，而且适用场景较广。
 
 问：有没有出React版本的计划？
-这个正在计划当中，但是事实上，不是所有页面都适合React，比如无限滚动，不使用React性能会更优。有的时候要在体验最优和工程化最优做一个权衡，如果体验达不到预期，要学会放弃工程化最优的方案。
+
+答：这个正在计划当中，但是事实上，不是所有页面都适合React，比如无限滚动，不使用React性能会更优。有的时候要在体验最优和工程化最优做一个权衡，如果体验达不到预期，要学会放弃工程化最优的方案。
 
 问：AlloyTouch和transformjs什么关系？
-没有关系。AlloyTouch专注于触摸和运动，transformjs提供DOM和任意对象transformation能力以及一些基础工具函数。
+
+答：没有关系。AlloyTouch专注于触摸和运动，transformjs提供DOM和任意对象transformation能力以及一些基础工具函数。
 但是建议一起使用。这里需要注意的是，CSS版本的AlloyTouch强制必须和transformjs一起使用。
 
 ## 开始AlloyTouch
