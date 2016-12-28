@@ -25,7 +25,6 @@ AlloyTouch在这个基础上更加激进，直接支持change事件，不用用�
 - 源代码可以[点击这里](https://github.com/AlloyTeam/AlloyTouch/blob/master/refresh/infinite/kandian.html)
 
 这里就是使用CSS版本制作的，而且滚动过程中可以执行change回调，所以头部的动画都在在change回调里进行处理的。
-注意，这里只是个DEMO页面，用来展示头部的动画，底部显示正在加载中是加载不出来数据的，所以不用等待了。
 
 ## 原理分析
 
