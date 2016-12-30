@@ -4,9 +4,9 @@
 
 ## Animation implementation
 **there are three ways of traditional web animation**：
-1. CSS3 Only ：transition/animation+transform（such as animate.css）
-2. JS + CSS3 transition or animation：Like the first one here, just add or remove animations via class add and remove in JS
-3. Pure JS control timeline: the first and second are built-in timeline in CSS, using setInterval / setTimeout / requestAnimationFrame constantly modify the DOM style attributes to generate animation
+* CSS3 Only ：transition/animation+transform（such as animate.css）
+* JS + CSS3 transition or animation：Like the first one here, just add or remove animations via class add and remove in JS
+* Pure JS control timeline: the first and second are built-in timeline in CSS, using setInterval / setTimeout / requestAnimationFrame constantly modify the DOM style attributes to generate animation
 
 **In React**：
 
