@@ -38,7 +38,7 @@
     }
 ```
 
-> 绑定时间封装成bind
+> 绑定事件封装成bind
 
 ```js
     function ease(x) {
