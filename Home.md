@@ -1,5 +1,6 @@
 Welcome to the AlloyTouch wiki!
 * [AlloyTouch源码分析-未完待续](https://github.com/AlloyTeam/AlloyTouch/wiki/AlloyTouch%E6%BA%90%E7%A0%81%E5%88%86%E6%9E%90)
+* [AlloyTouch Simple Select](https://github.com/AlloyTeam/AlloyTouch/wiki/Simple-Select)
 * [AlloyTouch学习笔记](https://segmentfault.com/a/1190000008022371)
 * [AlloyTouch实现下拉刷新](https://github.com/AlloyTeam/AlloyTouch/wiki/Pull-to-refresh)
 * [AlloyTouch实战--60行代码搞定QQ看点资料卡](https://github.com/AlloyTeam/AlloyTouch/wiki/kandian)
