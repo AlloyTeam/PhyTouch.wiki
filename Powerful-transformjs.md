@@ -364,7 +364,7 @@ var canvas = document.getElementById("ourCanvas"),
     rotation = 30 * Math.PI / 180;
 
 img.onload = function () {
-    ctx.sava();
+    ctx.save();
     ctx.setTransform(
         0.5 * Math.cos(rotation), 0.5 * Math.sin(rotation),
         -0.5 * Math.sin(rotation), 0.5 * Math.cos(rotation),
@@ -392,7 +392,7 @@ var matrix = Transform.getMatrix2D({
 });
 
 img.onload = function () {
-    ctx.sava();
+    ctx.save();
     ctx.setTransform(matrix.a, matrix.b, matrix.c, matrix.d, matrix.tx, matrix.ty);
     ctx.drawImage(img, 0, 0);
     ctx.restore();
